@@ -25,7 +25,7 @@ Component | Lead (+Deputies) | Description
 --------- | ---------------- | -----------
 [Accounting & Dumps](https://github.com/rucio/rucio/issues?q=label%3A%22Accounting+%26+Dumps%22+is%3Aissue+is%3Aopen) | [Thomas Beermann](https://github.com/tbeerman) | Database dumps (to hadoop) and *ATLAS* accounting scripts
 [Authentication](https://github.com/rucio/rucio/issues?q=label%3A%22Authentication%22+is%3Aissue+is%3Aopen) | [Mario Lassnig](https://github.com/mlassnig) | Client-server authentication, tokens, auth methods (kerberos, ssh, userpass, ...)
-[Clients](https://github.com/rucio/rucio/issues?q=label%3A%22Clients%22+is%3Aissue+is%3Aopen) | [Mario Lassnig](https://github.com/mlassnig) | General Python Clients and Command Line interface related development, rucio download, rucio upload; Specific component related client functionality is part of the other components
+[Clients](https://github.com/rucio/rucio/issues?q=label%3A%22Clients%22+is%3Aissue+is%3Aopen) | [Mario Lassnig](https://github.com/mlassnig), [Tomas Javurek](https://github.com/TomasJavurek) | General Python Clients and Command Line interface related development, rucio download, rucio upload; Specific component related client functionality is part of the other components
 [Consistency checks](https://github.com/rucio/rucio/issues?q=label%3A%22Consistency+checks%22+is%3Aissue+is%3Aopen) | [Tomas Javurek](https://github.com/TomasJavurek) | Dark data detection daemon: Auditor
 [Core & Internals](https://github.com/rucio/rucio/issues?q=label%3A%22Core+%26+Internals%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Vincent Garonne](https://github.com/vingar), [Mario Lassnig](https://github.com/mlassnig) | Database and all other core functionality not specifically part of other components
 [Data Pre-Placement](https://github.com/rucio/rucio/issues?q=label%3A%22Data+Pre-Placement%22+is%3Aissue+is%3Aopen) | [Thomas Beermann](https://github.com/tbeerman) | Data pre placement daemon: C3PO
@@ -41,13 +41,13 @@ Monitoring & Logging | [Thomas Beermann](https://github.com/tbeerman) | All thin
 [Probes & Alarms](https://github.com/rucio/rucio/issues?q=label%3A%22Probes+%26+Alarms%22+is%3Aissue+is%3Aopen) | [Cedric Serfon](https://github.com/cserf) | *ATLAS* Probes and alarms for Nagios
 [Rebalancing](https://github.com/rucio/rucio/issues?q=label%3A%22Rebalancing%22+is%3Aissue+is%3Aopen) | [Tomas Javurek](https://github.com/TomasJavurek) | Data rebalancing daemon: BB8
 [Recovery](https://github.com/rucio/rucio/issues?q=label%3A%22Recovery%22+is%3Aissue+is%3Aopen) | [Cedric Serfon](https://github.com/cserf) | Data recovery daemon: Necromancer
-[Release management](https://github.com/rucio/rucio/issues?q=label%3A%22Release+management%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12) | Packaging of new versions, package configuration
+[Release management](https://github.com/rucio/rucio/issues?q=label%3A%22Release+management%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Vincent Garonne](https://github.com/vingar) | Packaging of new versions, package configuration
 [RSE Manager](https://github.com/rucio/rucio/issues?q=label%3A%22RSE+Manager%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Tobias Wegner](https://github.com/TWAtGH) | All things RSE Manager and protocols
 [Rules](https://github.com/rucio/rucio/issues?q=label%3A%22Rules%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12) | Replication rules and rule daemons: Judge
 Subscriptions | [Cedric Serfon](https://github.com/cserf) | Subscription daemon: Transmogrifier
 [Testing](https://github.com/rucio/rucio/issues?q=label%3A%22Testing%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12) | Regression and Unit tests, automatic tests of submissions
 [Traces](https://github.com/rucio/rucio/issues?q=label%3A%22Traces%22+is%3Aissue+is%3Aopen) | [Thomas Beermann](https://github.com/tbeerman) | All things traces and Trace processing daemon: Kronos
-[Transfers](https://github.com/rucio/rucio/issues?q=label%3A%22Transfers%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12) | Transfer daemons: conveyor
+[Transfers](https://github.com/rucio/rucio/issues?q=label%3A%22Transfers%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Cedric Serfon](https://github.com/cserf) | Transfer daemons: conveyor
 [WebUI](https://github.com/rucio/rucio/issues?q=label%3A%22WebUI%22+is%3Aissue+is%3Aopen) | [Thomas Beermann](https://github.com/tbeerman) | Web user interface: Rucio Web UI
 
 # Documentation
