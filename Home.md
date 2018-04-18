@@ -40,7 +40,7 @@ Infrastructure | [Thomas Beermann](https://github.com/tbeerman), [Cedric Serfon]
 Monitoring & Logging | [Thomas Beermann](https://github.com/tbeerman) | All things logging and internal monitoring as well as *ATLAS* specific monitoring components
 [Probes & Alarms](https://github.com/rucio/rucio/issues?q=label%3A%22Probes+%26+Alarms%22+is%3Aissue+is%3Aopen) | [Cedric Serfon](https://github.com/cserf) | *ATLAS* Probes and alarms for Nagios
 [Rebalancing](https://github.com/rucio/rucio/issues?q=label%3A%22Rebalancing%22+is%3Aissue+is%3Aopen) | [Tomas Javurek](https://github.com/TomasJavurek) | Data rebalancing daemon: BB8
-[Recovery](https://github.com/rucio/rucio/issues?q=label%3A%22Recovery%22+is%3Aissue+is%3Aopen) | [Cedric Serfon](https://github.com/cserf) | Data recovery daemon: Necromancer
+[Recovery](https://github.com/rucio/rucio/issues?q=label%3A%22Recovery%22+is%3Aissue+is%3Aopen) | [Cedric Serfon](https://github.com/cserf), [Tomas Javurek](https://github.com/TomasJavurek) | Data recovery daemon: Necromancer
 [Release management](https://github.com/rucio/rucio/issues?q=label%3A%22Release+management%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Vincent Garonne](https://github.com/vingar) | Packaging of new versions, package configuration
 [RSE Manager](https://github.com/rucio/rucio/issues?q=label%3A%22RSE+Manager%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Tobias Wegner](https://github.com/TWAtGH) | All things RSE Manager and protocols
 [Rules](https://github.com/rucio/rucio/issues?q=label%3A%22Rules%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12) | Replication rules and rule daemons: Judge
