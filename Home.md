@@ -44,7 +44,7 @@ Monitoring & Logging | [Thomas Beermann](https://github.com/tbeerman) | All thin
 [Release management](https://github.com/rucio/rucio/issues?q=label%3A%22Release+management%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Vincent Garonne](https://github.com/vingar) | Packaging of new versions, package configuration
 [RSE Manager](https://github.com/rucio/rucio/issues?q=label%3A%22RSE+Manager%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Tobias Wegner](https://github.com/TWAtGH) | All things RSE Manager and protocols
 [Rules](https://github.com/rucio/rucio/issues?q=label%3A%22Rules%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12) | Replication rules and rule daemons: Judge
-Subscriptions | [Cedric Serfon](https://github.com/cserf) | Subscription daemon: Transmogrifier
+[Subscriptions](https://github.com/rucio/rucio/issues?q=label%3A%22Subscriptions%22+is%3Aissue+is%3Aopen) | [Cedric Serfon](https://github.com/cserf) | Subscription daemon: Transmogrifier
 [Testing](https://github.com/rucio/rucio/issues?q=label%3A%22Testing%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12) | Regression and Unit tests, automatic tests of submissions
 [Traces](https://github.com/rucio/rucio/issues?q=label%3A%22Traces%22+is%3Aissue+is%3Aopen) | [Thomas Beermann](https://github.com/tbeerman) | All things traces and Trace processing daemon: Kronos
 [Transfers](https://github.com/rucio/rucio/issues?q=label%3A%22Transfers%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Cedric Serfon](https://github.com/cserf) | Transfer daemons: conveyor
