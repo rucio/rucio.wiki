@@ -23,7 +23,6 @@ The component lead is responsible for the planning and development of patches an
 
 Component | Lead (+Deputies) | Description 
 --------- | ---------------- | -----------
-[Accounting & Dumps](https://github.com/rucio/rucio/issues?q=label%3A%22Accounting+%26+Dumps%22+is%3Aissue+is%3Aopen) | [Thomas Beermann](https://github.com/tbeerman) | Database dumps (to hadoop) and *ATLAS* accounting scripts
 [Authentication & Authorisation](https://github.com/rucio/rucio/issues?q=label%3A%22Authentication+%26+Authorisation%22+is%3Aissue+is%3Aopen) | [Mario Lassnig](https://github.com/mlassnig), [Jaroslav Guenther](https://github.com/gumond) | Client-server authentication, tokens, auth methods (kerberos, ssh, userpass, ...)
 [Clients](https://github.com/rucio/rucio/issues?q=label%3A%22Clients%22+is%3Aissue+is%3Aopen) | [Mario Lassnig](https://github.com/mlassnig), [Tomas Javurek](https://github.com/TomasJavurek) | General Python Clients and Command Line interface related development, rucio download, rucio upload; Specific component related client functionality is part of the other components
 [Consistency checks](https://github.com/rucio/rucio/issues?q=label%3A%22Consistency+checks%22+is%3Aissue+is%3Aopen) | [Tomas Javurek](https://github.com/TomasJavurek), [Dimitrios Christidis](https://github.com/dchristidis) | Dark data detection daemon: Auditor
