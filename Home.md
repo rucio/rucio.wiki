@@ -23,7 +23,7 @@ The component lead is responsible for the planning and development of patches an
 
 Component | Lead (+Deputies) | Description 
 --------- | ---------------- | -----------
-[Authentication & Authorisation](https://github.com/rucio/rucio/issues?q=label%3A%22Authentication+%26+Authorisation%22+is%3Aissue+is%3Aopen) | [Mario Lassnig](https://github.com/mlassnig), [Jaroslav Guenther](https://github.com/gumond) | Client-server authentication, tokens, auth methods (kerberos, ssh, userpass, ...)
+[Authentication & Authorisation](https://github.com/rucio/rucio/issues?q=label%3A%22Authentication+%26+Authorisation%22+is%3Aissue+is%3Aopen) | [Mario Lassnig](https://github.com/mlassnig), [Rizart Dona](https://github.com/rizart) | Client-server authentication, Rucio tokens, auth methods (kerberos, ssh, userpass, OIDC, ...)
 [Clients](https://github.com/rucio/rucio/issues?q=label%3A%22Clients%22+is%3Aissue+is%3Aopen) | [Mario Lassnig](https://github.com/mlassnig), [Tomas Javurek](https://github.com/TomasJavurek) | General Python Clients and Command Line interface related development, rucio download, rucio upload; Specific component related client functionality is part of the other components
 [Consistency checks](https://github.com/rucio/rucio/issues?q=label%3A%22Consistency+checks%22+is%3Aissue+is%3Aopen) | [Tomas Javurek](https://github.com/TomasJavurek), [Dimitrios Christidis](https://github.com/dchristidis) | Dark data detection daemon: Auditor
 [Core & Internals](https://github.com/rucio/rucio/issues?q=label%3A%22Core+%26+Internals%22+is%3Aissue+is%3Aopen) | [Martin Barisits](https://github.com/bari12), [Mario Lassnig](https://github.com/mlassnig) | Database and all other core functionality not specifically part of other components
