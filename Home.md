@@ -57,11 +57,11 @@ Component | Lead (+Deputies) | Description
 # Documentation
 
 General information and latest documentation about Rucio can be found
-at [readthedocs](http://rucio.readthedocs.io).
+[here](https://rucio.cern.ch/documentation).
 
 # Operators
 
-To learn how to deploy and configure Rucio, consult the [documentation](http://rucio.readthedocs.io/#operator-documentation) available online.
+To learn how to deploy and configure Rucio, consult the [documentation](https://rucio.cern.ch/documentation/docs/installing-rucio-server) available online.
 
 # Getting Support
 
