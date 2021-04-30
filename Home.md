@@ -61,7 +61,7 @@ General information and latest documentation about Rucio can be found
 
 # Operators
 
-To learn how to deploy and configure Rucio, consult the [documentation](https://rucio.cern.ch/documentation/docs/installing-rucio-server) available online.
+To learn how to deploy and configure Rucio, consult the [documentation](https://rucio.cern.ch/documentation/installing-rucio-server) available online.
 
 # Getting Support
 
